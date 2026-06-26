@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sahil Kanjariya | Matrimonial Biodata</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600&family=Noto+Sans+Gujarati:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <style>
+    :root{
+      --ink:#0f1923;--ink-mid:#2c3e50;--ink-soft:#5a6a7a;
+      --slate:#1e3045;--slate-mid:#2e4a6a;
+      --gold:#b8903a;--gold-lt:#d4a84b;--gold-pale:#f0e2c0;
+      --light:#f7f5f2;--white:#ffffff;
+      --border:rgba(184,144,58,0.22);--shadow:0 4px 24px rgba(15,25,35,0.08);
+    }
+    *{margin:0;padding:0;box-sizing:border-box;}
+    html{font-size:16px;scroll-behavior:smooth;}
+    body{font-family:'Inter',sans-serif;background:var(--light);color:var(--ink);overflow-x:hidden;}
+    body.gu{font-family:'Noto Sans Gujarati','Inter',sans-serif;}
+
+    /* ── LANG SWITCHER ── */
+    .lang-switcher{
+      display:flex;align-items:center;gap:0;
+      border:1.5px solid var(--gold);border-radius:3px;overflow:hidden;flex-shrink:0;
+    }
+    .lang-btn{
+      padding:.32rem .75rem;font-size:.68rem;font-weight:700;letter-spacing:.08em;
+      cursor:pointer;border:none;background:transparent;color:var(--gold);
+      transition:background .18s,color .18s;font-family:'Inter',sans-serif;
+      line-height:1.4;
+    }
+    .lang-btn.active{background:var(--gold);color:#fff;}
+    .lang-btn:not(.active):hover{background:var(--gold-pale);}
+    .lang-divider-v{width:1.5px;height:100%;background:var(--gold);flex-shrink:0;}
+
+    /* ── NAV ── */
+    nav{
+      position:fixed;top:0;width:100%;z-index:1000;
+      background:rgba(247,245,242,0.96);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+      border-bottom:1px solid var(--border);
+      display:flex;align-items:center;justify-content:space-between;
+      height:64px;padding:0 2rem;gap:1rem;
+    }
+    .nav-logo{display:flex;align-items:center;gap:.75rem;text-decoration:none;flex-shrink:0;}
+    .nav-logo svg{flex-shrink:0;}
+    .nav-brand-text{font-family:'Playfair Display',serif;font-size:1rem;font-weight:600;color:var(--slate);letter-spacing:.02em;}
+    .nav-links{display:flex;gap:2rem;list-style:none;}
+    .nav-links a{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);text-decoration:none;font-weight:500;transition:color .2s;}
+    .nav-links a:hover{color:var(--gold);}
+    .nav-right{display:flex;align-items:center;gap:.85rem;flex-shrink:0;}
+    .nav-cta{background:var(--slate);color:var(--gold-pale);padding:.5rem 1.1rem;border:none;cursor:pointer;font-family:'Inter',sans-serif;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600;transition:background .2s;border-radius:2px;}
+    .nav-cta:hover{background:var(--slate-mid);}
+    .hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:4px;z-index:1001;}
+    .hamburger span{display:block;width:24px;height:2px;background:var(--ink-mid);transition:all .3s;border-radius:2px;}
+    .hamburger.open span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+    .hamburger.open span:nth-child(2){opacity:0;}
+    .hamburger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+    .mobile-menu{
+      display:none;position:fixed;top:64px;left:0;right:0;
+      background:rgba(247,245,242,0.98);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);
+      border-bottom:1px solid var(--border);padding:1.5rem;z-index:999;flex-direction:column;gap:0;
+    }
+    .mobile-menu.open{display:flex;}
+    .mobile-menu a{display:block;font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-mid);text-decoration:none;font-weight:500;padding:.9rem 0;border-bottom:1px solid var(--border);transition:color .2s;}
+    .mobile-menu a:last-of-type{border-bottom:none;}
+    .mobile-menu a:hover{color:var(--gold);}
+    .mobile-lang{display:flex;align-items:center;justify-content:center;margin-top:1rem;gap:0;border:1.5px solid var(--gold);border-radius:3px;overflow:hidden;}
+    .mobile-lang-btn{flex:1;padding:.6rem 0;font-size:.75rem;font-weight:700;letter-spacing:.08em;cursor:pointer;border:none;background:transparent;color:var(--gold);transition:background .18s,color .18s;font-family:'Inter',sans-serif;}
+    .mobile-lang-btn.active{background:var(--gold);color:#fff;}
+    .mobile-lang-divider{width:1.5px;background:var(--gold);align-self:stretch;}
+    .mobile-cta{margin-top:.75rem;background:var(--slate);color:var(--gold-pale);padding:.75rem;text-align:center;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600;cursor:pointer;border:none;width:100%;font-family:'Inter',sans-serif;border-radius:2px;}
+
+    /* ── HERO ── */
+    #hero{min-height:100vh;display:grid;grid-template-columns:1fr 1fr;align-items:center;padding-top:64px;position:relative;overflow:hidden;background:linear-gradient(135deg,var(--light) 60%,var(--gold-pale) 100%);}
+    .hero-bg-lines{position:absolute;inset:0;z-index:0;background-image:linear-gradient(rgba(30,48,69,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(30,48,69,.04) 1px,transparent 1px);background-size:48px 48px;}
+    .hero-left{padding:4rem 3rem 4rem 5rem;position:relative;z-index:1;}
+    .hero-tag{display:inline-flex;align-items:center;gap:.5rem;font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:700;border:1px solid var(--gold);padding:.28rem .9rem;margin-bottom:1.8rem;border-radius:2px;}
+    body.gu .hero-tag{letter-spacing:0;font-size:.72rem;}
+    .hero-name{font-family:'Playfair Display',serif;font-size:clamp(3.2rem,5.5vw,5.8rem);font-weight:400;line-height:1.06;color:var(--ink);margin-bottom:1rem;}
+    body.gu .hero-name{font-family:'Noto Sans Gujarati',sans-serif;font-size:clamp(2.4rem,4.5vw,4.5rem);}
+    .hero-name em{font-style:italic;color:var(--slate);}
+    body.gu .hero-name em{font-style:normal;}
+    .hero-sub{font-size:.98rem;color:var(--ink-soft);line-height:1.85;max-width:400px;margin-bottom:2.5rem;font-weight:300;}
+    .hero-stats{display:flex;gap:2.2rem;margin-bottom:2.8rem;flex-wrap:wrap;}
+    .stat-item{text-align:left;}
+    .stat-value{font-family:'Playfair Display',serif;font-size:2rem;font-weight:600;color:var(--slate);line-height:1;}
+    body.gu .stat-value{font-family:'Noto Sans Gujarati',sans-serif;font-size:1.6rem;}
+    .stat-label{font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft);margin-top:.2rem;}
+    body.gu .stat-label{letter-spacing:0;font-size:.7rem;}
+    .stat-sep{width:1px;background:var(--border);height:40px;align-self:center;}
+    .hero-cta{display:inline-block;background:var(--slate);color:var(--gold-pale);padding:.85rem 2.2rem;font-size:.72rem;letter-spacing:.15em;text-transform:uppercase;text-decoration:none;font-weight:600;transition:background .25s,transform .2s;border-radius:2px;}
+    body.gu .hero-cta{letter-spacing:0;font-size:.82rem;}
+    .hero-cta:hover{background:var(--slate-mid);transform:translateY(-2px);}
+    .hero-right{position:relative;z-index:1;height:100vh;display:flex;align-items:center;justify-content:center;padding:5rem 4rem 5rem 1.5rem;}
+    .hero-img-frame{position:relative;width:100%;max-width:380px;}
+    .hero-img-frame img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block;border-radius:2px;}
+    .hero-img-frame::before{content:'';position:absolute;top:-14px;left:-14px;right:14px;bottom:14px;border:2px solid var(--gold);z-index:-1;border-radius:2px;}
+    .hero-img-frame::after{content:'';position:absolute;bottom:-14px;right:-14px;left:14px;top:14px;background:var(--gold-pale);z-index:-2;border-radius:2px;}
+    .hero-img-badge{position:absolute;bottom:-18px;left:-18px;background:var(--slate);color:var(--gold-lt);padding:.9rem 1.3rem;font-family:'Playfair Display',serif;font-size:.85rem;font-style:italic;border-radius:2px;}
+    body.gu .hero-img-badge{font-family:'Noto Sans Gujarati',sans-serif;font-style:normal;font-size:.82rem;}
+
+    /* ── SECTIONS ── */
+    section{padding:5.5rem 0;}
+    .container{max-width:1100px;margin:0 auto;padding:0 2rem;}
+    .section-eyebrow{font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:.5rem;}
+    body.gu .section-eyebrow{letter-spacing:.04em;font-size:.75rem;}
+    .section-title{font-family:'Playfair Display',serif;font-size:clamp(1.9rem,4vw,2.9rem);font-weight:400;color:var(--ink);line-height:1.15;margin-bottom:.8rem;}
+    body.gu .section-title{font-family:'Noto Sans Gujarati',sans-serif;font-size:clamp(1.6rem,3.5vw,2.5rem);}
+    .divider{width:48px;height:2.5px;background:var(--gold);margin:1rem 0 2.2rem;border-radius:2px;}
+
+    /* ── QUOTE BAND ── */
+    .quote-block{background:var(--slate);padding:4.5rem 2rem;text-align:center;}
+    .quote-text{font-family:'Playfair Display',serif;font-size:clamp(1.15rem,2.8vw,1.85rem);font-style:italic;font-weight:400;color:var(--gold-pale);line-height:1.7;max-width:700px;margin:0 auto 1.2rem;}
+    body.gu .quote-text{font-family:'Noto Sans Gujarati',sans-serif;font-style:normal;font-size:clamp(1rem,2.4vw,1.55rem);}
+    .quote-attr{font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-lt);font-weight:600;display:flex;align-items:center;justify-content:center;gap:.8rem;}
+    body.gu .quote-attr{letter-spacing:.04em;}
+    .quote-attr-line{width:36px;height:1px;background:var(--gold-lt);opacity:.5;}
+
+    /* ── ABOUT ── */
+    #about{background:var(--white);}
+    .about-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:4.5rem;align-items:center;}
+    .about-photo{position:relative;}
+    .about-photo img{width:100%;aspect-ratio:2/3;object-fit:cover;display:block;border-radius:2px;}
+    .about-photo-accent{position:absolute;top:18px;right:-18px;width:55%;height:40%;border:2px solid var(--gold-lt);z-index:-1;border-radius:2px;}
+    .details-list{list-style:none;}
+    .details-list li{display:flex;justify-content:space-between;align-items:flex-start;padding:.85rem 0;border-bottom:1px solid rgba(184,144,58,.13);font-size:.9rem;gap:1rem;}
+    .details-list li:last-child{border-bottom:none;}
+    .dl-key{display:flex;align-items:center;gap:.55rem;color:var(--ink-soft);font-weight:500;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;flex:0 0 50%;}
+    body.gu .dl-key{letter-spacing:0;font-size:.8rem;}
+    .dl-key svg{flex-shrink:0;opacity:.7;}
+    .dl-val{color:var(--ink);font-weight:400;text-align:right;flex:1;}
+
+    /* ── FAMILY ── */
+    #family{background:var(--light);}
+    .family-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:.5rem;}
+    .fcard{background:var(--white);border:1px solid var(--border);padding:1.8rem 1.5rem 1.8rem 1.8rem;position:relative;overflow:hidden;transition:transform .25s,box-shadow .25s;border-radius:3px;}
+    .fcard:hover{transform:translateY(-5px);box-shadow:0 16px 40px rgba(0,0,0,.09);}
+    .fcard-accent{position:absolute;top:0;left:0;width:4px;height:100%;background:var(--gold);}
+    .fcard-icon{width:44px;height:44px;border-radius:50%;background:var(--gold-pale);display:flex;align-items:center;justify-content:center;margin-bottom:.9rem;color:var(--gold);}
+    .fcard-label{font-size:.63rem;letter-spacing:.13em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:.3rem;}
+    body.gu .fcard-label{letter-spacing:.02em;font-size:.72rem;}
+    .fcard-name{font-family:'Playfair Display',serif;font-size:1.05rem;font-weight:600;color:var(--ink);margin-bottom:.2rem;line-height:1.3;}
+    body.gu .fcard-name{font-family:'Noto Sans Gujarati',sans-serif;font-size:.95rem;}
+    .fcard-sub{font-size:.8rem;color:var(--ink-soft);}
+
+    /* ── GALLERY ── */
+    #gallery{background:var(--slate);}
+    #gallery .section-eyebrow{color:var(--gold-lt);}
+    #gallery .section-title{color:var(--light);}
+    #gallery .divider{background:var(--gold-lt);}
+    .gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:1rem;}
+    .gallery-item{overflow:hidden;position:relative;cursor:pointer;border-radius:3px;}
+    .gallery-item img{width:100%;max-height:460px;object-fit:cover;display:block;transition:transform .5s ease;border-radius:3px;}
+    .gallery-item:hover img{transform:scale(1.04);}
+    .gallery-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(30,48,69,.75) 0%,transparent 60%);opacity:0;transition:opacity .3s;border-radius:3px;}
+    .gallery-item:hover .gallery-overlay{opacity:1;}
+    .gallery-caption{position:absolute;bottom:.9rem;left:1rem;color:#fff;font-size:.76rem;opacity:0;transition:opacity .3s;letter-spacing:.06em;font-weight:500;}
+    .gallery-item:hover .gallery-caption{opacity:1;}
+
+    /* ── CONTACT ── */
+    #contact{background:var(--white);}
+    .contact-wrap{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start;}
+    .contact-info-block{display:flex;flex-direction:column;gap:.85rem;}
+    .contact-item{display:flex;align-items:flex-start;gap:1rem;padding:1rem 1.2rem;background:var(--light);border-left:3.5px solid var(--gold);border-radius:0 3px 3px 0;transition:box-shadow .2s;}
+    .contact-item:hover{box-shadow:var(--shadow);}
+    .contact-item-link{text-decoration:none;color:inherit;display:flex;align-items:flex-start;gap:1rem;width:100%;}
+    .contact-icon-wrap{width:38px;height:38px;border-radius:50%;background:var(--gold-pale);display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px;color:var(--gold);}
+    .contact-label{font-size:.6rem;letter-spacing:.13em;text-transform:uppercase;color:var(--gold);font-weight:700;display:block;margin-bottom:.1rem;}
+    body.gu .contact-label{letter-spacing:.02em;font-size:.68rem;}
+    .contact-val{font-size:.88rem;font-weight:500;color:var(--ink);}
+    .contact-val a{color:var(--ink);text-decoration:none;}
+    .contact-val a:hover{color:var(--gold);}
+    .contact-quote{padding:1.8rem 1.6rem;background:var(--slate);border-radius:3px;margin-top:1rem;}
+    .contact-quote p{font-family:'Playfair Display',serif;font-size:1.05rem;font-style:italic;color:var(--gold-pale);line-height:1.75;font-weight:400;}
+    body.gu .contact-quote p{font-family:'Noto Sans Gujarati',sans-serif;font-style:normal;font-size:.95rem;}
+    .contact-quote .quote-sig{margin-top:1rem;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-lt);font-weight:600;}
+    body.gu .contact-quote .quote-sig{letter-spacing:.02em;}
+    .map-block{border-radius:3px;overflow:hidden;border:1px solid var(--border);}
+    .map-inner{background:linear-gradient(135deg,#e8f4f8,#ddeeff);padding:2rem 1.5rem;display:flex;flex-direction:column;gap:.5rem;align-items:flex-start;}
+    .map-address-label{font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:.3rem;display:flex;align-items:center;gap:.4rem;}
+    body.gu .map-address-label{letter-spacing:.02em;font-size:.7rem;}
+    .map-address-text{font-size:.92rem;color:var(--ink);line-height:1.6;}
+    .map-link{margin-top:.7rem;display:inline-flex;align-items:center;gap:.4rem;background:var(--slate);color:var(--gold-pale);padding:.5rem 1.1rem;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;font-weight:600;text-decoration:none;border-radius:2px;transition:background .2s;}
+    body.gu .map-link{letter-spacing:.02em;font-size:.75rem;}
+    .map-link:hover{background:var(--slate-mid);}
+    .quick-bio-label{font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:.8rem;display:flex;align-items:center;gap:.4rem;}
+    body.gu .quick-bio-label{letter-spacing:.02em;font-size:.72rem;}
+    .quick-bio-list{list-style:none;display:flex;flex-direction:column;gap:.6rem;}
+    .quick-bio-list li{display:flex;align-items:center;gap:.6rem;font-size:.85rem;color:var(--ink);}
+
+    /* ── FOOTER ── */
+    footer{background:var(--ink);padding:3rem 2rem;text-align:center;}
+    .footer-logo{display:flex;justify-content:center;margin-bottom:1.2rem;}
+    .footer-name{font-family:'Playfair Display',serif;font-size:1.45rem;font-style:italic;font-weight:400;color:var(--gold-lt);margin-bottom:.5rem;}
+    body.gu .footer-name{font-family:'Noto Sans Gujarati',sans-serif;font-style:normal;}
+    .footer-sub{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:1.2rem;display:flex;align-items:center;justify-content:center;gap:.6rem;}
+    body.gu .footer-sub{letter-spacing:.02em;}
+    .footer-sub-line{width:24px;height:1px;background:var(--gold);opacity:.5;}
+    .footer-copy{font-size:.68rem;color:rgba(255,255,255,.25);}
+
+    /* ── ANIMATIONS ── */
+    @keyframes fadeUp{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:translateY(0)}}
+    .hero-tag{animation:fadeUp .6s ease both;animation-delay:.1s;}
+    .hero-name{animation:fadeUp .6s ease both;animation-delay:.25s;}
+    .hero-sub{animation:fadeUp .6s ease both;animation-delay:.4s;}
+    .hero-stats{animation:fadeUp .6s ease both;animation-delay:.5s;}
+    .hero-cta{animation:fadeUp .6s ease both;animation-delay:.6s;}
+    .hero-img-frame{animation:fadeUp .8s ease both;animation-delay:.3s;}
+
+    /* ── RESPONSIVE ── */
+    @media(max-width:1024px){
+      .hero-left{padding:4rem 2.5rem 4rem 3rem;}
+      .hero-right{padding:4rem 2rem 4rem 1rem;}
+      .about-grid{gap:3rem;}
+    }
+    @media(max-width:900px){
+      .nav-links,.nav-cta{display:none;}
+      .hamburger{display:flex;}
+      #hero{grid-template-columns:1fr;min-height:auto;padding-top:64px;}
+      .hero-right{height:auto;padding:2rem 2rem 1rem;order:-1;}
+      .hero-img-frame{max-width:300px;margin:0 auto;}
+      .hero-left{padding:2rem 1.5rem 3.5rem;text-align:center;}
+      .hero-sub{max-width:100%;}
+      .hero-stats{justify-content:center;}
+      .about-grid{grid-template-columns:1fr;gap:2rem;}
+      .about-photo{max-width:280px;margin:0 auto;}
+      .about-photo-accent{display:none;}
+      .family-cards{grid-template-columns:1fr 1fr;}
+      .gallery-grid{grid-template-columns:1fr 1fr;}
+      .contact-wrap{grid-template-columns:1fr;gap:2rem;}
+      section{padding:4rem 0;}
+    }
+    @media(max-width:600px){
+      nav{padding:0 1.1rem;height:58px;}
+      .mobile-menu{top:58px;}
+      #hero{padding-top:58px;}
+      .hero-right{padding:2rem 1.2rem 1rem;}
+      .hero-img-frame{max-width:260px;}
+      .hero-img-frame::before{top:-10px;left:-10px;right:10px;bottom:10px;}
+      .hero-img-frame::after{bottom:-10px;right:-10px;left:10px;top:10px;}
+      .hero-img-badge{bottom:-14px;left:-14px;font-size:.78rem;padding:.6rem .9rem;}
+      .hero-left{padding:1.8rem 1.2rem 3rem;}
+      .hero-name{font-size:clamp(2.4rem,9vw,3.4rem);}
+      body.gu .hero-name{font-size:clamp(1.9rem,7.5vw,2.8rem);}
+      .hero-sub{font-size:.9rem;margin-bottom:1.6rem;}
+      .hero-stats{gap:1.2rem;margin-bottom:1.8rem;}
+      .stat-value{font-size:1.6rem;}
+      .stat-sep{display:none;}
+      section{padding:3rem 0;}
+      .container{padding:0 1.1rem;}
+      .about-photo{max-width:220px;}
+      .details-list li{flex-direction:column;gap:.18rem;}
+      .dl-key{flex:none;}
+      .dl-val{text-align:left;}
+      .family-cards{grid-template-columns:1fr;}
+      .fcard{padding:1.3rem 1.1rem 1.3rem 1.6rem;}
+      .gallery-grid{grid-template-columns:1fr;}
+      .gallery-overlay,.gallery-caption{opacity:1;}
+      .contact-item{padding:.85rem .95rem;gap:.8rem;}
+      .quote-block{padding:3rem 1.2rem;}
+      footer{padding:2.2rem 1.2rem;}
+      .lang-btn{padding:.28rem .6rem;font-size:.64rem;}
+    }
+    @media(max-width:380px){
+      .hero-name{font-size:2.2rem;}
+      body.gu .hero-name{font-size:1.8rem;}
+      .hero-img-frame{max-width:220px;}
+      .hero-stats{gap:1rem;}
+      .stat-value{font-size:1.4rem;}
+    }
+  </style>
+</head>
+<body>
+
+<!-- ── NAV ── -->
+<nav>
+  <a href="#hero" class="nav-logo">
+    <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <rect width="40" height="40" rx="4" fill="#1e3045"/>
+      <text x="50%" y="27" text-anchor="middle" font-family="Playfair Display,Georgia,serif" font-size="16" font-weight="700" fill="#d4a84b" letter-spacing="0.5">SK</text>
+    </svg>
+    <span class="nav-brand-text" data-en="Sahil Kanjariya" data-gu="સાહિલ કણજરીયા">Sahil Kanjariya</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#hero" data-en="Home" data-gu="હોમ">Home</a></li>
+    <li><a href="#about" data-en="About" data-gu="વ્યક્તિ">About</a></li>
+    <li><a href="#family" data-en="Family" data-gu="પરિવાર">Family</a></li>
+    <li><a href="#gallery" data-en="Gallery" data-gu="ગેલેરી">Gallery</a></li>
+    <li><a href="#contact" data-en="Contact" data-gu="સંપર્ક">Contact</a></li>
+  </ul>
+  <div class="nav-right">
+    <div class="lang-switcher" id="langSwitcher">
+      <button class="lang-btn active" id="btnEn" onclick="setLang('en')">EN</button>
+      <div class="lang-divider-v"></div>
+      <button class="lang-btn" id="btnGu" onclick="setLang('gu')">ગુ</button>
+    </div>
+    <button class="nav-cta" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})" data-en="Contact" data-gu="સંપર્ક">Contact</button>
+  </div>
+  <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#hero" onclick="closeMobileMenu()" data-en="Home" data-gu="હોમ">Home</a>
+  <a href="#about" onclick="closeMobileMenu()" data-en="About" data-gu="વ્યક્તિ">About</a>
+  <a href="#family" onclick="closeMobileMenu()" data-en="Family" data-gu="પરિવાર">Family</a>
+  <a href="#gallery" onclick="closeMobileMenu()" data-en="Gallery" data-gu="ગેલેરી">Gallery</a>
+  <a href="#contact" onclick="closeMobileMenu()" data-en="Contact" data-gu="સંપર્ક">Contact</a>
+  <div class="mobile-lang">
+    <button class="mobile-lang-btn active" id="mBtnEn" onclick="setLang('en')">English</button>
+    <div class="mobile-lang-divider"></div>
+    <button class="mobile-lang-btn" id="mBtnGu" onclick="setLang('gu')">ગુજરાતી</button>
+  </div>
+  <button class="mobile-cta" onclick="closeMobileMenu();document.getElementById('contact').scrollIntoView({behavior:'smooth'})" data-en="Contact Info" data-gu="સંપર્ક માહિતી">Contact Info</button>
+</div>
+
+<!-- ── HERO ── -->
+<section id="hero">
+  <div class="hero-bg-lines"></div>
+  <div class="hero-left">
+    <div class="hero-tag" data-en="✦ Matrimonial Biodata ✦" data-gu="✦ લગ્ન બાયોડેટા ✦">✦ Matrimonial Biodata ✦</div>
+    <h1 class="hero-name">
+      <span data-en="Sahil" data-gu="સાહિલ">Sahil</span><br/>
+      <em data-en="Kanjariya" data-gu="કણજરીયા">Kanjariya</em>
+    </h1>
+    <p class="hero-sub" data-en="A sincere and hardworking young man from Ahmedabad, grounded in strong family values, guided by faith, and dedicated to honest craftsmanship." data-gu="અમદાવાદના એક પ્રામાણિક અને મહેનતુ યુવક, મજબૂત પારિવારિક મૂલ્યો સાથે, શ્રદ્ધામાં માર્ગ ખેડતા અને ઈમાનદાર કારીગરીને સમર્પિત.">A sincere and hardworking young man from Ahmedabad, grounded in strong family values, guided by faith, and dedicated to honest craftsmanship.</p>
+    <div class="hero-stats">
+      <div class="stat-item">
+        <div class="stat-value" data-en="22" data-gu="૨૨">22</div>
+        <div class="stat-label" data-en="Years Old" data-gu="વર્ષ">Years Old</div>
+      </div>
+      <div class="stat-sep"></div>
+      <div class="stat-item">
+        <div class="stat-value">5'5"</div>
+        <div class="stat-label" data-en="Height" data-gu="ઊંચાઈ">Height</div>
+      </div>
+      <div class="stat-sep"></div>
+      <div class="stat-item">
+        <div class="stat-value" data-en="Hindu" data-gu="હિન્દુ">Hindu</div>
+        <div class="stat-label" data-en="Religion" data-gu="ધર્મ">Religion</div>
+      </div>
+    </div>
+    <a href="#contact" class="hero-cta" data-en="Get in Touch" data-gu="સંપર્ક કરો">Get in Touch</a>
+  </div>
+  <div class="hero-right">
+    <div class="hero-img-frame">
+      <img src="img2.jpeg" alt="Sahil Kanjariya"/>
+      <div class="hero-img-badge" data-en="Software Developer" data-gu="સૉફ્ટવેર ડેવલપર">Software Developer</div>
+    </div>
+  </div>
+</section>
+
+<!-- ── QUOTE BAND ── -->
+<div class="quote-block">
+  <p class="quote-text" data-en='"A man of humble beginnings, unwavering values, and a warm heart — prepared to build a meaningful life together."' data-gu='"એક નમ્ર પૃષ્ઠભૂમિ ધરાવતો, અડગ મૂલ્યો સાથેનો અને ઉષ્માળ હૃદયવાળો યુવક — સાથે મળીને અર્થપૂર્ણ જીવન ઘડવા તૈયાર."'>"A man of humble beginnings, unwavering values, and a warm heart — prepared to build a meaningful life together."</p>
+  <div class="quote-attr">
+    <span class="quote-attr-line"></span>
+    <span data-en="Sathwara · Hindu · Ahmedabad, Gujarat" data-gu="સથવારા · હિન્દુ · અમદાવાદ, ગુજરાત">Sathwara · Hindu · Ahmedabad, Gujarat</span>
+    <span class="quote-attr-line"></span>
+  </div>
+</div>
+
+<!-- ── ABOUT ── -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-photo">
+        <img src="img7.jpeg" alt="Sahil Kanjariya"/>
+        <div class="about-photo-accent"></div>
+      </div>
+      <div>
+        <p class="section-eyebrow" data-en="Personal Details" data-gu="વ્યક્તિગત વિગતો">Personal Details</p>
+        <h2 class="section-title" data-en="Who I Am" data-gu="હું કોણ છું">Who I Am</h2>
+        <div class="divider"></div>
+        <ul class="details-list">
+          <li>
+            <span class="dl-key"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg><span data-en="Full Name" data-gu="પૂરું નામ">Full Name</span></span>
+            <span class="dl-val" data-en="Sahil Maheshbhai Kanjariya" data-gu="સાહિલ મહેશભાઈ કણજરીયા">Sahil Maheshbhai Kanjariya</span>
+          </li>
+          <li>
+            <span class="dl-key"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg><span data-en="Date of Birth" data-gu="જન્મ તારીખ">Date of Birth</span></span>
+            <span class="dl-val" data-en="13 May 2004" data-gu="૧૩ મે ૨૦૦૪">13 May 2004</span>
+          </li>
+          <li>
+            <span class="dl-key"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M4 6h16M4 18h16"/></svg><span data-en="Education" data-gu="શિક્ષણ">Education</span></span>
+            <span class="dl-val" data-en="5 ft 5 in (165 cm)" data-gu="૫ ફૂટ ૫ ઈંચ (૧૬૫ સે.મી.)">5 ft 5 in (165 cm)</span>
+          </li>
+          <li>
+            <span class="dl-key"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M4 6h16M4 18h16"/></svg><span data-en="Religion" data-gu="ધર્મ">Religion</span></span>
+            <span class="dl-val" data-en="Hindu" data-gu="હિન્દુ">Hindu</span>
+          </li>
+          <li>
+            <span class="dl-key"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg><span data-en="Caste" data-gu="જ્ઞાાતિ">Caste</span></span>
+            <span class="dl-val" data-en="Sathwara" data-gu="સથવારા">Sathwara</span>
+          </li>
+          <li>
+            <span class="dl-key"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg><span data-en="Complexion" data-gu="રંગ">Complexion</span></span>
+            <span class="dl-val" data-en="Wheatish" data-gu="ઘઉંવર્ણ">Wheatish</span>
+          </li>
+          <li>
+            <span class="dl-key"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg><span data-en="Education" data-gu="શિક્ષણ">Education</span></span>
+            <span class="dl-val" data-en="BCA (Completed) · MCA (Completed)" data-gu="BCA (પૂર્ણ) · MCA (પૂર્ણ)">BCA (Completed) · MCA (Completed)</span>
+          </li>
+          <li>
+            <span class="dl-key"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg><span data-en="Occupation" data-gu="વ્યવસાય">Occupation</span></span>
+            <span class="dl-val" data-en="Software Developer" data-gu="સૉફ્ટવેર ડેવલપર">Software Developer</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FAMILY ── -->
+<section id="family">
+  <div class="container">
+    <p class="section-eyebrow" data-en="Family Background" data-gu="પારિવારિક પૃષ્ઠભૂમિ">Family Background</p>
+    <h2 class="section-title" data-en="Our Family" data-gu="અમારો પરિવાર">Our Family</h2>
+    <div class="divider"></div>
+    <div class="family-cards">
+      <div class="fcard">
+        <div class="fcard-accent"></div>
+        <div class="fcard-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="4"/><path d="M4 21v-1a8 8 0 0 1 16 0v1"/></svg></div>
+        <div class="fcard-label" data-en="Father" data-gu="પિતા">Father</div>
+        <div class="fcard-name" data-en="Maheshbhai Nagarbhai Kanjariya" data-gu="મહેશભાઈ નગરભાઈ કાંજરિયા">Maheshbhai Nagarbhai Kanjariya</div>
+        <div class="fcard-sub" data-en="Occupation: Tailor Business" data-gu="વ્યવસાય: દરજી વ્યવસાય">Occupation: Tailor Business</div>
+      </div>
+      <div class="fcard">
+        <div class="fcard-accent"></div>
+        <div class="fcard-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="4"/><path d="M4 21v-1a8 8 0 0 1 16 0v1"/><path d="M9 11.5C9 13 10 14 12 14s3-1 3-2.5"/></svg></div>
+        <div class="fcard-label" data-en="Mother" data-gu="માતા">Mother</div>
+        <div class="fcard-name" data-en="Rasilaben Maheshbhai Kanjariya" data-gu="રસીલાબેન મહેશભાઈ કાંજરિયા">Rasilaben Maheshbhai Kanjariya</div>
+        <div class="fcard-sub" data-en="Occupation: Housewife" data-gu="વ્યવસાય: ગૃહિણી">Occupation: Housewife</div>
+      </div>
+      <div class="fcard">
+        <div class="fcard-accent"></div>
+        <div class="fcard-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+        <div class="fcard-label" data-en="Siblings" data-gu="ભાઈ-બહેન">Siblings</div>
+        <div class="fcard-name" data-en="1 Brother" data-gu="૧ ભાઈ">1 Brother</div>
+        <div class="fcard-sub" data-en="Un-Married: 1 Brother" data-gu="અપરિણીત: ૧ ભાઈ">Un-Married: 1 Brother</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── GALLERY ── -->
+<section id="gallery">
+  <div class="container">
+    <p class="section-eyebrow" data-en="Visual Memoir" data-gu="ફોટો સ્મૃતિ">Visual Memoir</p>
+    <h2 class="section-title" data-en="Gallery" data-gu="ગ્યાલેરી">Gallery</h2>
+    <div class="divider"></div>
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <img src="img8.jpeg" alt="Casual Wear"/>
+        <div class="gallery-overlay"></div>
+        <div class="gallery-caption" data-en="Casual Wear" data-gu="સામાન્ય પહેરવેશ">Casual Wear</div>
+      </div>
+      <div class="gallery-item">
+        <img src="img4.jpeg" alt="Traditional Occasion"/>
+        <div class="gallery-overlay"></div>
+        <div class="gallery-caption" data-en="Traditional Occasion" data-gu="પ્રસંગોચિત પોશાક">Traditional Occasion</div>
+      </div>
+      <div class="gallery-item">
+        <img src="img5.jpeg" alt="Party Wear"/>
+        <div class="gallery-overlay"></div>
+        <div class="gallery-caption" data-en="Party Wear" data-gu="પાર્ટી પોશાક">Party Wear</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CONTACT ── -->
+<section id="contact">
+  <div class="container">
+    <p class="section-eyebrow" data-en="Get In Touch" data-gu="સંપર્કમાં રહો">Get In Touch</p>
+    <h2 class="section-title" data-en="Contact Information" data-gu="સંપર્ક માહિતી">Contact Information</h2>
+    <div class="divider"></div>
+    <div class="contact-wrap">
+      <div>
+        <div class="contact-info-block">
+          <div class="contact-item">
+            <a href="https://wa.me/919106246203" target="_blank" rel="noopener noreferrer" class="contact-item-link">
+              <div class="contact-icon-wrap"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+              <div>
+                <span class="contact-label" data-en="WhatsApp" data-gu="વ્હૉટ્સઍપ">WhatsApp</span>
+                <span class="contact-val">+91 9106246203</span>
+              </div>
+            </a>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon-wrap"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="2 4 12 13 22 4"/></svg></div>
+            <div>
+              <span class="contact-label" data-en="Email" data-gu="ઈ-મેઇલ">Email</span>
+              <span class="contact-val"><a href="mailto:sahilkanjariya4@gmail.com">sahilkanjariya4@gmail.com</a></span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon-wrap"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2A19.79 19.79 0 0 1 11.39 19a19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 3.1 4.18 2 2 0 0 1 5.09 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L9.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+            <div>
+              <span class="contact-label" data-en="Father's Contact" data-gu="પિતાનો સંપર્ક">Father's Contact</span>
+              <span class="contact-val">+91 9723341585</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon-wrap"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+            <div>
+              <span class="contact-label" data-en="Address" data-gu="સરનામું">Address</span>
+              <span class="contact-val" data-en="107/2 Diamond Park Society, Near Gayatri School, Khodiyar Nagar Road, Ahmedabad, Gujarat 382350" data-gu="૧૦૭/૨ ડાયમંડ પાર્ક સોસાયટી, ગાયત્રી સ્કૂલ નજીક, ખોડિયાર નગર રોડ, અમદાવાદ, ગુજરાત ૩૮૨૩૫૦">107/2 Diamond Park Society, Near Gayatri School, Khodiyar Nagar Road, Ahmedabad, Gujarat 382350</span>
+            </div>
+          </div>
+        </div>
+        <div class="contact-quote">
+          <p data-en='"A warm, family-loving individual skilled in his craft, ready to welcome a life partner who shares the values of hard work, respect, and togetherness."' data-gu='"એક ઉષ્માળ, પરિવારપ્રેમી વ્યક્તિ, પોતાની કળામાં નિપુણ — જે જીવનસાથીને આવકારવા તૈયાર છે, જે મહેનત, આદર અને સહિષ્ણુતાના મૂલ્યો ધરાવે."'>"A warm, family-loving individual skilled in his craft, ready to welcome a life partner who shares the values of hard work, respect, and togetherness."</p>
+          <div class="quote-sig" data-en="— Sahil Kanjariya" data-gu="— સાહિલ કાંજરિયા">— Sahil Kanjariya</div>
+        </div>
+      </div>
+      <div class="map-block">
+        <div class="map-inner">
+          <div class="map-address-label">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span data-en="Current Location" data-gu="વર્તમાન સ્થાન">Current Location</span>
+          </div>
+          <div class="map-address-text" data-en="107/2 Diamond Park Society,<br/>Near Gayatri School,<br/>Khodiyar Nagar Road,<br/>Ahmedabad, Gujarat – 382350" data-gu="૧૦૭/૨ ડાયમંડ પાર્ક સોસાયટી,<br/>ગાયત્રી સ્કૂલ નજીક,<br/>ખોડિયાર નગર રોડ,<br/>અમદાવાદ, ગુજરાત – ૩૮૨૩૫૦">107/2 Diamond Park Society,<br/>Near Gayatri School,<br/>Khodiyar Nagar Road,<br/>Ahmedabad, Gujarat – 382350</div>
+          <a href="https://maps.google.com/?q=Khodiyar+Nagar+Road+Ahmedabad+Gujarat+382350" target="_blank" rel="noopener noreferrer" class="map-link">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span data-en="View on Map" data-gu="નકશામાં જુઓ">View on Map</span>
+          </a>
+          <div style="margin-top:1.5rem;border-top:1px solid rgba(30,48,69,.12);padding-top:1.4rem;">
+            <div class="quick-bio-label">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+              <span data-en="Quick Bio" data-gu="ટૂંકી માહિતી">Quick Bio</span>
+            </div>
+            <ul class="quick-bio-list">
+              <li><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span data-en="Sathwara Community" data-gu="સથવારા સમાજ">Sathwara Community</span></li>
+              <li><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span data-en="Hindu Religion" data-gu="હિન્દુ ધર્મ">Hindu Religion</span></li>
+              <li><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span data-en="Kumbha Rashi (Aquarius)" data-gu="કુંભ રાશિ (Aquarius)">Kumbha Rashi (Aquarius)</span></li>
+              <li><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span data-en="Software Developer · MCA Running" data-gu="સૉફ્ટવેર ડેવલપર · MCA ચાલુ">Software Developer · MCA Running</span></li>
+              <li><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span data-en="BCA (Completed) · MCA (Completed)" data-gu="BCA (પૂર્ણ) · MCA (પૂર્ણ)">BCA (Completed) · MCA (Completed)</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <div class="footer-logo">
+    <svg width="52" height="52" viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <rect width="52" height="52" rx="6" fill="#1e3045"/>
+      <rect x="1" y="1" width="50" height="50" rx="5" stroke="#b8903a" stroke-width="1" opacity="0.5"/>
+      <text x="50%" y="35" text-anchor="middle" font-family="Playfair Display,Georgia,serif" font-size="22" font-weight="700" fill="#d4a84b" letter-spacing="1">SK</text>
+    </svg>
+  </div>
+  <div class="footer-name" data-en="Sahil Maheshbhai Kanjariya" data-gu="સાહિલ મહેશભાઈ કણજરીયા">Sahil Maheshbhai Kanjariya</div>
+  <div class="footer-sub">
+    <span class="footer-sub-line"></span>
+    <span data-en="Sathwara · Hindu · Ahmedabad, Gujarat" data-gu="સથવારા · હિન્દુ · અમદાવાદ, ગુજરાત">Sathwara · Hindu · Ahmedabad, Gujarat</span>
+    <span class="footer-sub-line"></span>
+  </div>
+  <div class="footer-copy" data-en="© 2026 All Rights Reserved" data-gu="© ૨૦૨૬ સર્વ હક્ક સુરક્ષિત">© 2026 All Rights Reserved</div>
+</footer>
+
+<script>
+  /* ── HAMBURGER ── */
+  const hamburger = document.getElementById('hamburger');
+  const mobileMenu = document.getElementById('mobileMenu');
+  hamburger.addEventListener('click',()=>{
+    hamburger.classList.toggle('open');
+    mobileMenu.classList.toggle('open');
+  });
+  function closeMobileMenu(){
+    hamburger.classList.remove('open');
+    mobileMenu.classList.remove('open');
+  }
+  document.addEventListener('click',(e)=>{
+    if(!hamburger.contains(e.target)&&!mobileMenu.contains(e.target)) closeMobileMenu();
+  });
+
+  /* ── LANGUAGE SWITCHER ── */
+  let currentLang = 'en';
+
+  function setLang(lang) {
+    currentLang = lang;
+    // Toggle body class for font/style overrides
+    document.body.classList.toggle('gu', lang === 'gu');
+
+    // Update all data-en / data-gu elements
+    document.querySelectorAll('[data-en]').forEach(el => {
+      const val = el.getAttribute('data-' + lang);
+      if (val !== null) {
+        // If it contains HTML (like <br/>), use innerHTML
+        if (val.includes('<')) {
+          el.innerHTML = val;
+        } else {
+          el.textContent = val;
+        }
+      }
+    });
+
+    // Update nav lang buttons
+    document.getElementById('btnEn').classList.toggle('active', lang === 'en');
+    document.getElementById('btnGu').classList.toggle('active', lang === 'gu');
+    document.getElementById('mBtnEn').classList.toggle('active', lang === 'en');
+    document.getElementById('mBtnGu').classList.toggle('active', lang === 'gu');
+
+    // Update html lang attribute
+    document.documentElement.lang = lang === 'gu' ? 'gu' : 'en';
+  }
+</script>
+</body>
+</html>
